@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1024" height="1024" role="img" aria-label="KasterVid">
+ <defs>
+  <linearGradient id="ink" x2="0.8" y2="1"><stop stop-color="#123448"/><stop offset="1" stop-color="#040d1b"/></linearGradient>
+  <linearGradient id="film" x1="0.2" y1="0" x2="0.6" y2="1"><stop stop-color="#acffec"/><stop offset=".49" stop-color="#23edce"/><stop offset="1" stop-color="#0190a7"/></linearGradient>
+  <linearGradient id="cut" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#ffdaa0"/><stop offset="1" stop-color="#ff692d"/></linearGradient>
+ </defs>
+ <rect x="4" y="4" width="248" height="248" rx="57" fill="url(#ink)" stroke="#285468" stroke-width="3"/>
+ <path d="M49 56 Q49 46 59 46 H95 V122 L51 167 Q49 169 49 166 Z" fill="url(#film)"/>
+ <path d="M50 183 L164 53 Q170 46 183 46 H223 L146 131 L218 211 H172 Q161 211 155 204 L115 158 L73 206 Q69 211 61 211 H50Z" fill="url(#film)"/>
+ <path d="M146 131 L218 211 H172 Q161 211 155 204 L115 158 L126 146Z" fill="#0083a0"/>
+ <path d="M185 108 Q185 101 192 105 L226 125 Q232 129 226 133 L192 153 Q185 157 185 150Z" fill="url(#cut)"/>
+</svg>

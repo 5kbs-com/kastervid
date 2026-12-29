@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kastervid.kio.run/sitemap.xml
